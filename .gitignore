@@ -1,0 +1,6 @@
+# Compiled binaries
+ghelper
+ghelper-gui
+
+# Object files
+*.o
